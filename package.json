@@ -1,0 +1,20 @@
+{
+  "name": "excel-calculator",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "calculate.js",
+  "scripts": {
+    "start": "node calculate.js",
+    "test": "node test.js"
+  },
+  "keywords": ["excel", "google-sheets", "calculator", "formulas"],
+  "author": "",
+  "license": "ISC",
+  "description": "Excel calculator with Google Sheets API integration for formula-based calculations",
+  "dependencies": {
+    "googleapis": "^134.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
